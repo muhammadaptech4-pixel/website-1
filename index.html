@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clearpak – Premium PET Bottles & Jars, Karachi</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f6f7;--ink:#0b242b;--mute:#5a7480;--line:#d6e2e6;--card:#fff;--teal:#0e7c8b;--teal-d:#07454f;--deep:#041c22;--cap:#e8a23a;--err:#c0392b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Manrope,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.logo{font-family:Fraunces,serif;font-weight:700;letter-spacing:-.01em}
+.wrap{max-width:1200px;margin:auto;padding:0 22px}.narrow{max-width:520px}
+:focus-visible{outline:3px solid var(--cap);outline-offset:2px}
+header{position:sticky;top:0;z-index:50;background:rgba(4,28,34,.94);backdrop-filter:blur(12px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;height:70px}
+.logo{font-size:1.6rem;color:#fff;display:flex;align-items:center;gap:10px}
+.logo i{width:13px;height:24px;background:#5cc6d4;border-radius:3px 3px 6px 6px;position:relative}
+.logo i:before{content:"";position:absolute;top:-6px;left:2px;width:9px;height:6px;background:var(--cap);border-radius:2px}
+nav{display:flex;gap:2px}
+nav a{padding:8px 11px;border-radius:8px;font-size:.86rem;font-weight:600;color:#9fc4cc}
+nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+nav a.on{color:#fff;background:rgba(92,198,212,.22)}
+.acts{display:flex;align-items:center;gap:10px}
+.pill{border:1.5px solid #5cc6d4;color:#5cc6d4;padding:7px 15px;border-radius:99px;font:600 .84rem Manrope;background:none;cursor:pointer;white-space:nowrap}
+.pill:hover{background:#5cc6d4;color:var(--deep)}
+.hi{font-size:.84rem;color:#9fc4cc}
+#mb{display:none;background:none;border:0;font-size:1.7rem;color:#5cc6d4;cursor:pointer}
+@media(max-width:1080px){#mb{display:block}
+ nav{display:none;position:absolute;top:70px;left:0;right:0;background:var(--deep);flex-direction:column;padding:12px 22px 18px}
+ nav.open{display:flex}.hi{display:none}}
+
+/* hero */
+.hero{background:radial-gradient(ellipse at 80% 30%,#11707e 0,var(--deep) 62%);color:#fff;padding:90px 0 100px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.5rem);line-height:1.04}
+.hero p{font-size:1.15rem;color:#a9ced5;max-width:520px;margin:22px 0 32px}
+.cluster{display:flex;align-items:flex-end;justify-content:center;gap:6px;height:380px}
+.cluster svg{filter:drop-shadow(0 24px 30px rgba(0,0,0,.35))}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.cluster{height:260px}}
+.btn{display:inline-block;background:var(--teal);color:#fff;border:0;padding:13px 28px;border-radius:12px;font:700 .95rem Manrope;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--teal-d)}
+.hero .btn{background:var(--cap);color:#2b1a00}.hero .btn:hover{background:#f3b658}
+.btn.alt{background:none!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.4);margin-left:8px}
+.btn.full{width:100%;margin-top:18px}
+.stats{background:var(--deep);border-top:1px solid rgba(255,255,255,.08)}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px;padding:30px 22px;color:#fff}
+.stats b{display:block;font:700 2rem Fraunces,serif;color:#5cc6d4}.stats span{font-size:.85rem;color:#8fb3bb}
+
+/* sections */
+section.pg{display:none;padding:60px 0 80px;min-height:70vh}
+section.pg.show{display:block}
+section.pg.hero.show{display:block;min-height:0;padding:90px 0 100px}
+.blk{padding-top:76px}
+h2.t{font-size:2.4rem;line-height:1.15;margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:34px;max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px}
+.grid.c2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 1px 2px rgba(7,69,79,.05),0 12px 30px -16px rgba(7,69,79,.22);transition:transform .25s,box-shadow .25s}
+.grid>.card:hover{transform:translateY(-5px);box-shadow:0 22px 40px -18px rgba(7,69,79,.35)}
+.card h3{font-size:1.2rem;margin-bottom:4px}.card .d{color:var(--mute);font-size:.9rem;min-height:44px}
+.slot{height:210px;border-radius:14px;margin-bottom:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 35%,#fff,#dcebee 80%);position:relative}
+.slot img{width:100%;height:100%;object-fit:cover}
+.slot svg{height:86%;filter:drop-shadow(0 10px 12px rgba(7,69,79,.25))}
+.tag{position:absolute;top:10px;left:10px;background:var(--teal-d);color:#fff;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:99px}
+.rate{margin:14px 0 6px;font-size:.88rem;color:var(--mute)}.rate b{font:700 1.5rem Fraunces,serif;color:var(--teal-d)}
+.q{display:flex;align-items:center;gap:6px;margin:10px 0}
+.q button{width:38px;height:38px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-size:1.2rem;cursor:pointer;color:var(--ink)}
+.q button:hover{border-color:var(--teal);color:var(--teal)}
+.q input{width:66px;text-align:center;margin:0;padding:8px}
+.tot{font-size:.9rem;color:var(--mute);margin-bottom:12px}.tot b{color:var(--ink);font-size:1.05rem}
+.ic{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--teal),#5cc6d4);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.ic svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.steps{counter-reset:s}.steps .card{position:relative;padding-top:56px}
+.steps .card:before{counter-increment:s;content:counter(s);position:absolute;top:16px;left:20px;width:30px;height:30px;border-radius:50%;background:var(--cap);color:#2b1a00;font-weight:800;display:flex;align-items:center;justify-content:center}
+.cta{background:linear-gradient(120deg,var(--teal-d),var(--teal));color:#fff;border-radius:24px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:76px}
+.cta h2{font-size:2rem}.cta p{color:#c4e4e9}.cta .btn{background:var(--cap);color:#2b1a00}
+
+/* gallery */
+.gal{columns:3 260px;column-gap:20px}
+.gal figure{break-inside:avoid;margin-bottom:20px;border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 12px 30px -16px rgba(7,69,79,.25)}
+.gal .pic{display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 30%,#fff,#d3e6ea 85%)}
+.gal .pic svg{height:78%;filter:drop-shadow(0 12px 14px rgba(7,69,79,.28))}
+.gal .pic img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{padding:12px 16px;font-size:.88rem;font-weight:600}
+
+label{display:block;margin-top:16px;font-size:.85rem;font-weight:600}
+input,textarea,select{width:100%;margin-top:6px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--teal)}
+.tabs{display:flex;gap:6px;background:#e1ecef;padding:5px;border-radius:12px}
+.tabs button{flex:1;padding:10px;border:0;border-radius:8px;background:none;font:700 .9rem Manrope;color:var(--mute);cursor:pointer}
+.tabs button.on{background:#fff;color:var(--teal-d)}
+.err{color:var(--err);font-size:.85rem;min-height:1.2em;margin-top:10px}
+.map iframe{width:100%;height:400px;border:1px solid var(--line);border-radius:20px}
+table{width:100%;border-collapse:collapse}th{font-size:.8rem;color:var(--mute);text-align:left;padding:8px}td{padding:12px 8px;border-top:1px solid var(--line)}
+.sum{text-align:right;font-size:1.2rem;margin-top:20px}.sum b{font:700 1.7rem Fraunces,serif;color:var(--teal-d)}
+.x{background:none;border:0;color:var(--err);cursor:pointer;font-size:1.1rem}
+.sm .q button{width:30px;height:30px}.sm .q input{width:54px;padding:5px}
+.list{list-style:none}.list li{padding:8px 0;border-bottom:1px solid var(--line)}
+footer{background:var(--deep);color:#8fb3bb;padding:40px 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}footer a{color:#fff}
+#toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:13px 24px;border-radius:12px;font-weight:600;font-size:.9rem;transition:transform .3s;z-index:99}
+#toast.show{transform:translate(-50%,0)}
+/* ===== LIGHT TEAL THEME (neeche ka hissa) ===== */
+:root{--bg:#e6f3f5;--line:#c3dde2;--teal:#0e7c8b;--teal-d:#07454f}
+
+/* Home ka neeche wala poora area */
+#homebody{
+  background:
+    radial-gradient(circle at 90% 8%, rgba(92,198,212,.35) 0, transparent 38%),
+    radial-gradient(circle at 5% 55%, rgba(232,162,58,.12) 0, transparent 35%),
+    linear-gradient(180deg,#d4edf1 0%,#e9f6f7 40%,#d7eef2 100%);
+  position:relative;
+}
+
+/* Headings ke neeche amber line */
+h2.t{color:var(--teal-d)}
+h2.t:after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--cap);margin-top:10px}
+
+/* Cards: safed, teal top border, halka glow */
+.card{border:1px solid #bfdde3;border-top:4px solid var(--teal);
+  box-shadow:0 14px 34px -18px rgba(7,69,79,.35)}
+.grid>.card:hover,a.card:hover{transform:translateY(-6px);
+  box-shadow:0 26px 44px -18px rgba(14,124,139,.5);border-top-color:var(--cap)}
+
+/* Bottle wale image boxes */
+.slot,.gal .pic{background:radial-gradient(circle at 50% 30%,#ffffff 0,#bfe3ea 90%)}
+
+/* Why / steps ke cards ko halka teal tint */
+#why .card{background:linear-gradient(160deg,#ffffff,#eaf7f9)}
+#steps .card{background:#ffffff}
+
+/* Best sellers ke text */
+.rate b{color:var(--teal)}
+
+/* CTA banner ko aur gehra */
+.cta{background:linear-gradient(120deg,#041c22,#0e7c8b);box-shadow:0 24px 50px -24px rgba(4,28,34,.7)}
+
+/* Hero se neeche smooth transition */
+.stats{border-bottom:4px solid var(--cap)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="logo" href="#home"><i></i>PETBOT</a><nav id="nav"></nav><div class="acts" id="acts"></div></div></header>
+<main>
+
+<section class="pg hero" data-p="home"><div class="wrap">
+ <div><h1>Packaging as clear as what goes inside it.</h1>
+ <p>Premium food-grade PET bottles and jars, made in Karachi's SITE Industrial Area and delivered across Pakistan.</p>
+ <a class="btn" href="#bottles">Shop bottles</a><a class="btn alt" href="#gallery">View gallery</a></div>
+ <div class="cluster" id="cluster"></div>
+</div></section>
+<div class="stats" id="homestats"><div class="wrap"><div><b>100%</b><span>Food-grade PET</span></div><div><b>8</b><span>Bottle and jar sizes</span></div><div><b>Factory</b><span>Direct rates, no middlemen</span></div><div><b>Pakistan</b><span>Wide delivery</span></div></div></div>
+<section class="pg" data-p="home" id="homebody" style="min-height:0"><div class="wrap">
+ <h2 class="t">Shop by category</h2><p class="sub">Two ranges, built for beverage, food and household brands.</p>
+ <div class="grid c2" id="cats"></div>
+ <div class="blk"><h2 class="t">Best sellers</h2><p class="sub">The sizes our customers reorder most.</p><div class="grid" id="best"></div></div>
+ <div class="blk"><h2 class="t">Why brands choose us</h2><p class="sub">Quality you can see, prices you can plan around.</p><div class="grid" id="why"></div></div>
+ <div class="blk"><h2 class="t">How ordering works</h2><p class="sub">Four steps from account to delivery.</p><div class="grid steps" id="steps"></div></div>
+ <div class="cta"><div><h2>Need a custom size or bulk order?</h2><p>Send us a query and we will reply with a quote.</p></div><a class="btn" href="#queries">Send a query</a></div>
+</div></section>
+
+<section class="pg" data-p="gallery"><div class="wrap"><h2 class="t">Gallery</h2><p class="sub">A look at our bottles and jars.</p><div class="gal" id="gal"></div></div></section>
+<section class="pg" data-p="bottles"><div class="wrap"><h2 class="t">Bottles</h2><p class="sub">Choose a size and quantity. You need an account to add items to your cart.</p><div class="grid" data-cat="bottles"></div></div></section>
+<section class="pg" data-p="jars"><div class="wrap"><h2 class="t">Jars</h2><p class="sub">Choose a size and quantity. You need an account to add items to your cart.</p><div class="grid" data-cat="jars"></div></div></section>
+<section class="pg" data-p="cart"><div class="wrap"><h2 class="t">Your cart</h2><div id="cart"></div></div></section>
+
+<section class="pg" data-p="signup"><div class="wrap narrow"><div class="card">
+ <div class="tabs"><button class="on" data-m="signup">Sign up</button><button data-m="login">Log in</button></div>
+ <form id="auth"><label for="u">Username</label><input id="u" required minlength="3" autocomplete="username">
+ <label for="p">Password</label><input id="p" type="password" required minlength="4" autocomplete="current-password">
+ <p class="err" id="err"></p><button class="btn full" id="go">Sign up</button></form></div></div></section>
+
+<section class="pg" data-p="queries"><div class="wrap narrow"><h2 class="t">Queries</h2><p class="sub">Ask about sizes, bulk orders or custom designs.</p>
+ <form class="card" data-store="queries" data-msg="Query sent. We will reply soon.">
+ <label>Name</label><input name="name" required><label>Phone or email</label><input name="contact" required>
+ <label>Your query</label><textarea name="query" rows="5" required></textarea><button class="btn full">Send query</button></form></div></section>
+
+<section class="pg" data-p="feedback"><div class="wrap narrow"><h2 class="t">Feedback</h2><p class="sub">Tell us how we did.</p>
+ <form class="card" data-store="feedback" data-msg="Thank you for your feedback.">
+ <label>Name</label><input name="name" required>
+ <label>Rating</label><select name="rating"><option>5 – Excellent</option><option>4 – Good</option><option>3 – Average</option><option>2 – Poor</option><option>1 – Very poor</option></select>
+ <label>Your feedback</label><textarea name="feedback" rows="5" required></textarea><button class="btn full">Send feedback</button></form></div></section>
+
+<section class="pg" data-p="about"><div class="wrap"><h2 class="t">About us</h2><p class="sub">A Karachi manufacturer of PET packaging.</p>
+ <div class="card" style="max-width:780px"><p>Clearpak makes premium PET bottles and jars at our factory in the SITE Industrial Area, Karachi. We supply beverage, food and household brands across Pakistan.</p><br><p>We focus on three things: food-grade material, consistent quality and honest pricing. Whether you need a hundred pieces or a hundred thousand, we deliver on time.</p></div>
+ <div class="grid c2" style="margin-top:24px;max-width:780px"><div class="card"><h3>Mission</h3><p class="d">Safe, beautiful and affordable packaging for every brand.</p></div><div class="card"><h3>Vision</h3><p class="d">To be Pakistan's most trusted PET packaging partner.</p></div></div></div></section>
+
+<section class="pg" data-p="contact"><div class="wrap"><h2 class="t">Contact us</h2><p class="sub">Visit the factory or send us a message.</p>
+ <div class="grid c2"><div class="card"><h3>Get in touch</h3><ul class="list" style="margin-top:12px"><li>SITE Industrial Area, Karachi</li><li>+92 300 0000000</li><li>info@clearpak.com</li><li>Mon–Sat, 9am – 6pm</li></ul></div>
+ <form class="card" data-store="contacts" data-msg="Message sent. We will contact you.">
+ <label>Name</label><input name="name" required><label>Phone or email</label><input name="contact" required>
+ <label>Message</label><textarea name="message" rows="4" required></textarea><button class="btn full">Send message</button></form></div></div></section>
+
+<section class="pg" data-p="sitemap"><div class="wrap"><h2 class="t">Site map</h2><p class="sub">Our factory is in the SITE Industrial Area, Karachi, among many industrial mills.</p>
+ <div class="map"><iframe title="Factory location" loading="lazy" src="https://maps.google.com/maps?q=SITE+Industrial+Area+Karachi&output=embed"></iframe></div>
+ <h3 style="margin:38px 0 16px;font-size:1.5rem">All pages</h3><div class="grid" id="smap"></div></div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="yr"></span> Clearpak · SITE Industrial Area, Karachi</span><a href="#sitemap">Site map</a></div></footer>
+<div id="toast" role="status"></div>
+
+<script>
+/* ===== EDIT HERE =====
+   img: '' -> shows drawn artwork. Put your picture path, e.g. img:'images/bottle1.jpg', and it replaces the artwork. */
+const PRODUCTS=[
+ {id:'b1',c:'bottles',n:'PET Bottle 250ml',d:'Crystal-clear, food-grade PET for juices and small water packs.',p:18,img:'',k:0,s:.62},
+ {id:'b2',c:'bottles',n:'PET Bottle 500ml',d:'Our most popular size, light and strong with a leak-proof cap.',p:25,img:'',k:1,s:.78,best:1},
+ {id:'b3',c:'bottles',n:'PET Bottle 1 Litre',d:'Sturdy bottle for water, oil and beverages.',p:38,img:'',k:2,s:.92,best:1},
+ {id:'b4',c:'bottles',n:'PET Bottle 1.5 Litre',d:'Family-size bottle with a reinforced neck.',p:48,img:'',k:3,s:1},
+ {id:'j1',c:'jars',n:'PET Jar 250g',d:'Wide-mouth airtight jar for spices and sauces.',p:30,img:'',k:2,s:.7},
+ {id:'j2',c:'jars',n:'PET Jar 500g',d:'Clear jar for honey, pickles and snacks.',p:45,img:'',k:4,s:.82,best:1},
+ {id:'j3',c:'jars',n:'PET Jar 1 Kg',d:'Heavy-duty jar with a tamper-proof lid.',p:70,img:'',k:1,s:.92},
+ {id:'j4',c:'jars',n:'PET Jar 2 Kg',d:'Large storage jar for bulk food items.',p:110,img:'',k:0,s:1}
+];
+const GALLERY=[ /* add your photos: {img:'images/pic1.jpg',t:'Caption'} */
+ {t:'Water bottles',type:'bottle',k:0,h:300},{t:'Honey jars',type:'jar',k:2,h:360},{t:'Juice range',type:'bottle',k:2,h:340},
+ {t:'Spice jars',type:'jar',k:3,h:300},{t:'Family bottles',type:'bottle',k:1,h:380},{t:'Pickle jars',type:'jar',k:4,h:320},
+ {t:'Premium caps',type:'bottle',k:3,h:320},{t:'Bulk storage',type:'jar',k:1,h:360},{t:'Mini bottles',type:'bottle',k:4,h:300}
+];
+const NAV=[['home','Home'],['gallery','Gallery'],['bottles','Bottles'],['jars','Jars'],['queries','Queries'],['feedback','Feedback'],['about','About us'],['contact','Contact us'],['sitemap','Site map']];
+const TINT=['#6fcfdc','#8fd9a2','#f0c36b','#ee9d8e','#a3b2f0'];
+const IC={shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',box:'<path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/>',tag:'<path d="M3 12V4h8l10 10-8 8z"/><circle cx="8" cy="9" r="1.5"/>',truck:'<path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',drop:'<path d="M12 3s6 7 6 11a6 6 0 01-12 0c0-4 6-11 6-11z"/>',star:'<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>'};
+const icon=n=>`<div class="ic"><svg viewBox="0 0 24 24">${IC[n]}</svg></div>`;
+
+/* drawn product art */
+function bottle(k=0,s=1){const c=TINT[k%5],id='g'+Math.random().toString(36).slice(2,7),h=200*s;
+ return `<svg viewBox="0 0 100 200" height="${h}" preserveAspectRatio="xMidYMax meet"><defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="${c}" stop-opacity=".95"/><stop offset=".5" stop-color="${c}" stop-opacity=".55"/><stop offset="1" stop-color="${c}" stop-opacity=".9"/></linearGradient></defs>
+ <rect x="39" y="4" width="22" height="16" rx="3" fill="#e8a23a"/><rect x="36" y="9" width="28" height="3" fill="#c98616"/>
+ <path d="M41 20h18v18c0 8 20 14 20 34v108a12 12 0 01-12 12H33a12 12 0 01-12-12V72c0-20 20-26 20-34z" fill="#eef8fa" stroke="#9fcdd5" stroke-width="2"/>
+ <path d="M24 98h52v82a9 9 0 01-9 9H33a9 9 0 01-9-9z" fill="url(#${id})"/><path d="M22 112h56" stroke="#fff" stroke-opacity=".6" stroke-width="2"/>
+ <rect x="30" y="64" width="9" height="110" rx="4.5" fill="#fff" opacity=".55"/><rect x="26" y="126" width="48" height="26" rx="3" fill="#fff" opacity=".85"/><rect x="32" y="133" width="36" height="4" rx="2" fill="${c}"/><rect x="32" y="141" width="24" height="3" rx="1.5" fill="#9fb8bf"/></svg>`}
+function jar(k=0,s=1){const c=TINT[k%5],id='j'+Math.random().toString(36).slice(2,7),h=200*s;
+ return `<svg viewBox="0 0 100 200" height="${h}" preserveAspectRatio="xMidYMax meet"><defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="${c}" stop-opacity=".95"/><stop offset=".5" stop-color="${c}" stop-opacity=".55"/><stop offset="1" stop-color="${c}" stop-opacity=".9"/></linearGradient></defs>
+ <rect x="16" y="46" width="68" height="22" rx="5" fill="#e8a23a"/><rect x="16" y="60" width="68" height="4" fill="#c98616"/>
+ <path d="M20 68h60c4 0 6 3 6 8v96a14 14 0 01-14 14H28a14 14 0 01-14-14V76c0-5 2-8 6-8z" fill="#eef8fa" stroke="#9fcdd5" stroke-width="2"/>
+ <path d="M18 104h64v68a10 10 0 01-10 10H28a10 10 0 01-10-10z" fill="url(#${id})"/><rect x="24" y="78" width="9" height="96" rx="4.5" fill="#fff" opacity=".55"/>
+ <rect x="30" y="116" width="40" height="32" rx="3" fill="#fff" opacity=".88"/><rect x="36" y="124" width="28" height="4" rx="2" fill="${c}"/><rect x="36" y="133" width="18" height="3" rx="1.5" fill="#9fb8bf"/></svg>`}
+const art=(p)=>p.c==='jars'?jar(p.k,p.s):bottle(p.k,p.s);
+const slot=(p,tag)=>`<div class="slot">${tag?`<span class="tag">${tag}</span>`:''}${p.img?`<img src="${p.img}" alt="${p.n}">`:art(p)}</div>`;
+
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+let mem={};
+const ls={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch{return k in mem?mem[k]:d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{mem[k]=v}},del(k){try{localStorage.removeItem(k)}catch{delete mem[k]}}};
+const find=id=>PRODUCTS.find(x=>x.id===id),user=()=>ls.get('user',null),cart=()=>ls.get('cart',{});
+const count=()=>Object.values(cart()).reduce((a,b)=>a+b,0),rs=n=>'Rs '+n.toLocaleString('en-PK');
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2600)}
+
+function header(){
+ const page=(location.hash||'#home').slice(1),u=user();
+ $('#nav').innerHTML=NAV.map(([h,t])=>`<a href="#${h}" class="${h===page?'on':''}">${t}</a>`).join('');
+ $('#acts').innerHTML=`<a class="pill" href="#cart">Cart (${count()})</a>`+(u?`<span class="hi">Hi, ${u}</span><button class="pill" id="logout">Log out</button>`:`<a class="pill" href="#signup">Sign up</a>`)+`<button id="mb" aria-label="Menu">☰</button>`;
+ $('#mb').onclick=()=>$('#nav').classList.toggle('open');
+ const lo=$('#logout');if(lo)lo.onclick=()=>{ls.del('user');header();go('home')};
+}
+function card(p,tag){return `<div class="card" data-id="${p.id}">${slot(p,tag)}<h3>${p.n}</h3><p class="d">${p.d}</p>
+ <div class="rate"><b>${rs(p.p)}</b> per piece</div>
+ <div class="q"><button class="mi" aria-label="Decrease">−</button><input class="qi" type="number" min="1" value="1" aria-label="Quantity"><button class="pl" aria-label="Increase">+</button></div>
+ <div class="tot">Total: <b>${rs(p.p)}</b></div><button class="btn full add" style="margin-top:0">Add to cart</button></div>`}
+function build(){
+ $('#cluster').innerHTML=bottle(0,1.35)+jar(2,.95)+bottle(3,1.1);
+ $$('[data-cat]').forEach(g=>g.innerHTML=PRODUCTS.filter(x=>x.c===g.dataset.cat).map(p=>card(p,p.best?'Best seller':'')).join(''));
+ $('#best').innerHTML=PRODUCTS.filter(x=>x.best).map(p=>card(p,'Best seller')).join('');
+ $('#cats').innerHTML=[['bottles','Bottles','250ml to 1.5 litre bottles for water, juice and beverages.',bottle(0,1)],['jars','Jars','Wide-mouth airtight jars for honey, spices, pickles and snacks.',jar(2,1)]].map(([h,t,d,a])=>`<a class="card" href="#${h}"><div class="slot">${a}</div><h3>${t}</h3><p class="d">${d}</p></a>`).join('');
+ $('#why').innerHTML=[['shield','Safe material','BPA-free, food-grade PET on every product.'],['box','Any quantity','Order a few hundred pieces or a few hundred thousand.'],['tag','Factory rates','No middlemen, so the price you see is what you pay.'],['truck','Fast dispatch','Quick delivery across Karachi and Pakistan.'],['drop','Leak-proof','Tight caps and lids that keep contents fresh.'],['star','Consistent quality','Every batch is checked before it leaves the factory.']].map(([i,t,d])=>`<div class="card">${icon(i)}<h3>${t}</h3><p class="d">${d}</p></div>`).join('');
+ $('#steps').innerHTML=[['Create an account','Sign up with just a username and password.'],['Choose products','Pick a bottle or jar size and your quantity.'],['Place your order','Review the cart and confirm the total.'],['Receive delivery','We dispatch from our Karachi factory.']].map(([t,d])=>`<div class="card"><h3>${t}</h3><p class="d">${d}</p></div>`).join('');
+ $('#gal').innerHTML=GALLERY.map(g=>`<figure><div class="pic" style="height:${g.h||320}px">${g.img?`<img src="${g.img}" alt="${g.t}">`:(g.type==='jar'?jar(g.k,1):bottle(g.k,1))}</div><figcaption>${g.t}</figcaption></figure>`).join('');
+ $('#smap').innerHTML=NAV.concat([['signup','Sign up'],['cart','Cart']]).map(([h,t])=>`<a class="card" href="#${h}"><b>${t}</b></a>`).join('');
+ $('#yr').textContent=new Date().getFullYear();
+}
+function cartPage(){
+ const c=cart(),ids=Object.keys(c),box=$('#cart');
+ if(!user()){box.innerHTML='<div class="card"><p>Please <a href="#signup" style="color:var(--teal);font-weight:700">sign up</a> or log in to view your cart.</p></div>';return}
+ if(!ids.length){box.innerHTML='<div class="card"><p>Your cart is empty. <a href="#bottles" style="color:var(--teal);font-weight:700">Browse bottles</a></p></div>';return}
+ let total=0;
+ box.innerHTML=`<div class="card sm" style="overflow-x:auto"><table><tr><th>Product</th><th>Rate</th><th>Qty</th><th>Amount</th><th></th></tr>`+ids.map(id=>{const p=find(id),q=c[id],a=p.p*q;total+=a;return `<tr><td>${p.n}</td><td>${rs(p.p)}</td><td><div class="q"><button class="cm" data-id="${id}">−</button><input class="cq" data-id="${id}" type="number" min="1" value="${q}"><button class="cp" data-id="${id}">+</button></div></td><td>${rs(a)}</td><td><button class="x cr" data-id="${id}" aria-label="Remove">✕</button></td></tr>`}).join('')+`</table><div class="sum">Grand total: <b>${rs(total)}</b></div><button class="btn full" id="order">Place order</button></div>`;
+}
+let mode='signup';
+$$('.tabs button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;$$('.tabs button').forEach(x=>x.classList.toggle('on',x===b));$('#go').textContent=mode==='signup'?'Sign up':'Log in';$('#err').textContent=''});
+$('#auth').onsubmit=e=>{e.preventDefault();const u=$('#u').value.trim(),p=$('#p').value,users=ls.get('users',{}),err=$('#err');
+ if(mode==='signup'){if(users[u]){err.textContent='This username is taken. Choose another or log in.';return}users[u]=p;ls.set('users',users)}
+ else if(users[u]!==p){err.textContent='Wrong username or password.';return}
+ ls.set('user',u);e.target.reset();err.textContent='';toast(mode==='signup'?'Account created. Welcome!':'Logged in.');go(sessionStorage.getItem('next')||'bottles')};
+
+function go(p){location.hash=p}
+function route(){
+ let p=(location.hash||'#home').slice(1);if(!$(`[data-p="${p}"]`))p='home';
+ $$('section.pg').forEach(s=>s.classList.toggle('show',s.dataset.p===p));
+ $('#homestats').style.display=p==='home'?'block':'none';
+ if(p==='cart')cartPage();
+ $('#nav').classList.remove('open');header();scrollTo(0,0);
+ document.title=(p==='home'?'Clearpak':(NAV.find(n=>n[0]===p)||[0,p[0].toUpperCase()+p.slice(1)])[1])+' – Clearpak';
+}
+addEventListener('hashchange',route);
+
+document.addEventListener('click',e=>{
+ const t=e.target,cd=t.closest('.card[data-id]');
+ if(cd){const qi=$('.qi',cd),upd=()=>{qi.value=Math.max(1,parseInt(qi.value)||1);$('.tot b',cd).textContent=rs(qi.value*find(cd.dataset.id).p)};
+  if(t.matches('.pl')){qi.value=(+qi.value||1)+1;upd()}
+  if(t.matches('.mi')){qi.value=(+qi.value||1)-1;upd()}
+  if(t.matches('.add')){upd();
+   if(!user()){sessionStorage.setItem('next',location.hash.slice(1));toast('Please sign up first to order.');setTimeout(()=>go('signup'),800);return}
+   const c=cart(),id=cd.dataset.id;c[id]=(c[id]||0)+ +qi.value;ls.set('cart',c);header();toast('Added to cart.')}}
+ if(t.matches('.cp,.cm,.cr')){const c=cart(),id=t.dataset.id;if(t.matches('.cp'))c[id]++;if(t.matches('.cm'))c[id]=Math.max(1,c[id]-1);if(t.matches('.cr'))delete c[id];ls.set('cart',c);cartPage();header()}
+ if(t.id==='order'){const o=ls.get('orders',[]);o.push({user:user(),items:cart(),date:new Date().toISOString()});ls.set('orders',o);ls.del('cart');cartPage();header();toast('Order placed. Thank you!')}
+});
+document.addEventListener('input',e=>{if(e.target.matches('.qi')){const cd=e.target.closest('.card');$('.tot b',cd).textContent=rs(Math.max(1,parseInt(e.target.value)||1)*find(cd.dataset.id).p)}});
+document.addEventListener('change',e=>{if(e.target.matches('.cq')){const c=cart();c[e.target.dataset.id]=Math.max(1,parseInt(e.target.value)||1);ls.set('cart',c);cartPage();header()}});
+document.addEventListener('submit',e=>{const f=e.target;if(!f.dataset.store)return;e.preventDefault();const l=ls.get(f.dataset.store,[]);l.push(Object.fromEntries(new FormData(f)));ls.set(f.dataset.store,l);f.reset();toast(f.dataset.msg)});
+
+build();route();
+</script>
+</body>
+</html>
